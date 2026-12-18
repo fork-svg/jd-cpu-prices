@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "timestamp": "2026-12-18T07:35:51.276609",
+  "timestamp": "2026-12-18T17:13:25.600906",
   "source": "simulated",
   "products": [
     {
@@ -12,8 +12,8 @@
       "cores": 10,
       "threads": 16,
       "url": "https://item.jd.com/100023456701.html",
-      "price": 1337.21,
-      "original_price": 1470.93,
+      "price": 1262.7,
+      "original_price": 1388.97,
       "in_stock": true,
       "coupon": null
     },
@@ -26,9 +26,9 @@
       "cores": 14,
       "threads": 20,
       "url": "https://item.jd.com/100023456702.html",
-      "price": null,
+      "price": 1879.01,
       "original_price": null,
-      "in_stock": false,
+      "in_stock": true,
       "coupon": null
     },
     {
@@ -40,10 +40,10 @@
       "cores": 20,
       "threads": 28,
       "url": "https://item.jd.com/100023456703.html",
-      "price": 2926.8,
-      "original_price": 3219.48,
-      "in_stock": true,
-      "coupon": 85.44
+      "price": null,
+      "original_price": null,
+      "in_stock": false,
+      "coupon": null
     },
     {
       "id": "100023456704",
@@ -54,10 +54,10 @@
       "cores": 24,
       "threads": 32,
       "url": "https://item.jd.com/100023456704.html",
-      "price": 4325.87,
-      "original_price": 4758.46,
+      "price": 4220.54,
+      "original_price": null,
       "in_stock": true,
-      "coupon": null
+      "coupon": 60.45
     },
     {
       "id": "100023456705",
@@ -68,10 +68,10 @@
       "cores": 6,
       "threads": 12,
       "url": "https://item.jd.com/100023456705.html",
-      "price": 1192.39,
-      "original_price": null,
+      "price": 1016.4,
+      "original_price": 1118.04,
       "in_stock": true,
-      "coupon": 99.31
+      "coupon": 30.79
     },
     {
       "id": "100023456706",
@@ -82,8 +82,8 @@
       "cores": 8,
       "threads": 16,
       "url": "https://item.jd.com/100023456706.html",
-      "price": 1704.11,
-      "original_price": 1874.52,
+      "price": 1680.27,
+      "original_price": null,
       "in_stock": true,
       "coupon": null
     },
@@ -96,10 +96,10 @@
       "cores": 8,
       "threads": 16,
       "url": "https://item.jd.com/100023456707.html",
-      "price": 2781.02,
-      "original_price": 3059.12,
+      "price": 2612.9,
+      "original_price": 2874.19,
       "in_stock": true,
-      "coupon": null
+      "coupon": 76.09
     },
     {
       "id": "100023456708",
@@ -110,8 +110,8 @@
       "cores": 12,
       "threads": 24,
       "url": "https://item.jd.com/100023456708.html",
-      "price": 2914.59,
-      "original_price": 3206.05,
+      "price": 2963.6,
+      "original_price": 3259.96,
       "in_stock": true,
       "coupon": null
     },
@@ -124,7 +124,7 @@
       "cores": 16,
       "threads": 32,
       "url": "https://item.jd.com/100023456709.html",
-      "price": 4256.52,
+      "price": 4295.99,
       "original_price": null,
       "in_stock": true,
       "coupon": null
@@ -138,10 +138,10 @@
       "cores": 10,
       "threads": 16,
       "url": "https://item.jd.com/100023456710.html",
-      "price": 910.42,
+      "price": 1036.73,
       "original_price": null,
       "in_stock": true,
-      "coupon": 43.37
+      "coupon": null
     },
     {
       "id": "100023456711",
@@ -152,10 +152,10 @@
       "cores": 16,
       "threads": 24,
       "url": "https://item.jd.com/100023456711.html",
-      "price": 2235.25,
+      "price": null,
       "original_price": null,
-      "in_stock": true,
-      "coupon": 22.77
+      "in_stock": false,
+      "coupon": null
     },
     {
       "id": "100023456712",
@@ -166,10 +166,10 @@
       "cores": 6,
       "threads": 12,
       "url": "https://item.jd.com/100023456712.html",
-      "price": 743.87,
-      "original_price": null,
+      "price": 826.79,
+      "original_price": 909.47,
       "in_stock": true,
-      "coupon": null
+      "coupon": 38.74
     }
   ]
 }
